@@ -1,0 +1,1 @@
+var e=`/andrei-bites-corner/assets/OFFICAL-LOGO-B9aY6pMF.png`;export{e as t};

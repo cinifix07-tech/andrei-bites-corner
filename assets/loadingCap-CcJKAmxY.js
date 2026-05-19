@@ -1,0 +1,1 @@
+function e(e,t=0){if(t<=0)return e(),()=>{};let n=setTimeout(()=>{e()},t);return()=>{clearTimeout(n)}}export{e as t};

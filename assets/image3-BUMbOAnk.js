@@ -1,0 +1,1 @@
+var e=`/andrei-bites-corner/assets/image1-Cqj8kfVn.jpg`,t=`/andrei-bites-corner/assets/image2-DLuhwENT.jpg`,n=`/andrei-bites-corner/assets/image3-BDvOfQuQ.jpg`;export{t as n,e as r,n as t};
