@@ -16,7 +16,9 @@ export default defineConfig(({ mode }) => {
 
   return {
     base: isProductionBuild ? resolvedBasePath : "/",
+      base:"/andrei-bites-corner",
     plugins: [react()],
+  
     server: {
       // Bind to a single adapter/IP to avoid duplicate network URLs from virtual adapters.
       host: resolvedDevHost,

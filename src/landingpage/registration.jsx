@@ -262,7 +262,7 @@ function Registration({ onSignIn }) {
               <p className="text-on-surface-variant text-sm mt-2">Initialize your profile to begin.</p>
             </div>
 
-            <div className="glass-panel border border-outline-variant/20 rounded-[2.5rem] p-8 sm:p-12 shadow-2xl bg-surface-container/30 relative">
+            <div className="glass-panel border-2 border-outline-variant rounded-[2.5rem] p-8 sm:p-12 shadow-2xl bg-surface-container/30 relative">
               <header className="hidden lg:block mb-12">
                 <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-error mb-3">Registry Initialization</h3>
                 <h2 className="font-headline text-4xl font-black uppercase tracking-tighter text-on-surface">Registration</h2>

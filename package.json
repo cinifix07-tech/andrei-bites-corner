@@ -1,5 +1,5 @@
 {
-  "homepage": "https://cinifix07-tech.github.io/andrei-bites",
+  
   "name": "andrei-bites-corner",
   "private": true,
   "version": "0.0.0",
@@ -10,7 +10,8 @@
     "build": "vite build --configLoader native",
     "lint": "eslint .",
     "preview": "vite preview --configLoader native --port 4173",
-    "predeploy": "npm run build",
+    "gh-pages-clean": "gh-pages-clean",
+    "predeploy": "npm run gh-pages-clean && npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {

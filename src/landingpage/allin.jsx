@@ -320,7 +320,7 @@ function AllIn({ onBack, onLoginSuccess, onSignIn }) {
               <h2 className="font-headline text-2xl font-black uppercase tracking-tight text-on-surface">Andrei Bites Corner</h2>
             </div>
 
-            <div className="glass-panel border border-outline-variant/20 rounded-[2rem] p-8 sm:p-10 shadow-2xl bg-surface-container/40">
+            <div className="glass-panel border-2 border-outline-variant rounded-[2rem] p-8 sm:p-10 shadow-2xl bg-surface-container/40">
               <header className="mb-10">
                 <div className="flex items-center gap-4 justify-center lg:justify-start">
                   <img alt="Official Logo" className="hidden w-20 h-20 object-contain sm:block" src={officialLogo} />
